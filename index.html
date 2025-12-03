@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Peak Fitness Club – Shape Your Best</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; background: #eff1f3; color: #23272f;}
+    header { background: #388e3c; color: #fff; padding: 2em 0; text-align: center; }
+    nav { background: #215732; text-align: center; }
+    nav a {
+      color: #fff; padding: 1em 2em; display: inline-block; text-decoration: none; font-weight: bold;
+    }
+    nav a:hover { background: #388e3c; }
+    .container { max-width: 1100px; margin: 2em auto; background: #fff; padding: 2em; border-radius: 12px; box-shadow: 0 0 24px #b0bec5; }
+    section { margin-bottom: 2.3em;}
+    h2 { color: #388e3c; margin-bottom: 0.5em; }
+    .class-list, .trainer-list, .plan-list, .blog-list { display: flex; flex-wrap: wrap; gap: 2em;}
+    .class, .trainer, .plan, .blog-post {
+      background: #e0f2f1; padding: 1em 1.2em; border-radius: 9px; width: 230px; box-shadow: 0 1px 4px #81c784; margin-bottom: 1em;
+    }
+    .trainer img { width: 70px; height: 70px; border-radius: 50%; margin-bottom: 0.7em; object-fit: cover; }
+    .plan { background: #d0f8ce; border: 2px solid #388e3c;}
+    .plan-title { font-weight: bold; font-size: 1.08em;}
+    .blog-post { background: #f1f8e9; width: 100%;}
+    footer { background: #388e3c; color: #fff; text-align: center; padding: 1.2em 0; margin-top: 2em;}
+    @media (max-width: 800px) {
+      .container { padding: 1em; }
+      .class-list, .trainer-list, .plan-list, .blog-list {flex-direction: column; gap: 1em;}
+      .class, .trainer, .plan, .blog-post { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Peak Fitness Club</h1>
+    <p>Shape Your Best – Fitness for Everyone</p>
+  </header>
+  <nav>
+    <a href="#classes">Classes</a>
+    <a href="#trainers">Trainers</a>
+    <a href="#plans">Membership</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="container">
+    <!-- Class Includes -->
+    <section id="classes">
+      <h2>Our Classes</h2>
+      <div class="class-list">
+        <div class="class">
+          <strong>Yoga Flow</strong>
+          <p>Boost flexibility and mindfulness.</p>
+          <p>Mon, Wed, Fri – 7 am</p>
+        </div>
+        <div class="class">
+          <strong>HIIT Bootcamp</strong>
+          <p>High-Intensity Interval Training.</p>
+          <p>Tues, Thurs – 6 pm</p>
+        </div>
+        <div class="class">
+          <strong>Strength Training</strong>
+          <p>Build muscle and core strength.</p>
+          <p>Mon-Sat – 10 am</p>
+        </div>
+        <div class="class">
+          <strong>Dance Fitness</strong>
+          <p>Fun cardio with new music every day.</p>
+          <p>Sat, Sun – 5 pm</p>
+        </div>
+      </div>
+    </section>
+    <!-- Trainer Profiles -->
+    <section id="trainers">
+      <h2>Meet Our Trainers</h2>
+      <div class="trainer-list">
+        <div class="trainer">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Trainer Rahul">
+          <strong>Rahul Verma</strong>
+          <p>Certified HIIT & Strength Coach, 9+ yrs experience</p>
+        </div>
+        <div class="trainer">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Trainer Priya">
+          <strong>Priya Sharma</strong>
+          <p>Yoga & Wellness Expert, 12+ yrs experience</p>
+        </div>
+        <div class="trainer">
+          <img src="https://randomuser.me/api/portraits/women/50.jpg" alt="Trainer Simran">
+          <strong>Simran Ahuja</strong>
+          <p>Zumba & Dance Instructor, 7+ yrs experience</p>
+        </div>
+      </div>
+    </section>
+    <!-- Membership Plans -->
+    <section id="plans">
+      <h2>Membership Plans</h2>
+      <div class="plan-list">
+        <div class="plan">
+          <div class="plan-title">Basic</div>
+          <p>₹1199/month</p>
+          <ul>
+            <li>Unlimited Group Classes</li>
+            <li>Free Diet Consultation</li>
+          </ul>
+        </div>
+        <div class="plan">
+          <div class="plan-title">Premium</div>
+          <p>₹1999/month</p>
+          <ul>
+            <li>All Basic Features</li>
+            <li>Personal Trainer (2 sessions/week)</li>
+            <li>Sauna & Pool Access</li>
+          </ul>
+        </div>
+        <div class="plan">
+          <div class="plan-title">Family</div>
+          <p>₹3999/month</p>
+          <ul>
+            <li>Up to 4 Members</li>
+            <li>All Premium Features</li>
+            <li>Dedicated Family Classes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!-- Blog Section -->
+    <section id="blog">
+      <h2>Fitness Blog</h2>
+      <div class="blog-list">
+        <div class="blog-post">
+          <strong>The Power of Consistency</strong>
+          <div>Nov 21, 2025 | By Priya Sharma</div>
+          <div>Consistency is the key to seeing real results in any fitness journey. Read about simple ways to build lasting habits...</div>
+        </div>
+        <div class="blog-post">
+          <strong>HIIT vs. Cardio: Which Is Right?</strong>
+          <div>Nov 12, 2025 | By Rahul Verma</div>
+          <div>HIIT workouts offer fast fat burning, but traditional cardio is best for endurance and heart health. Tips to choose the best one for you!</div>
+        </div>
+        <div class="blog-post">
+          <strong>10 Easy Foods That Support Muscle Gain</strong>
+          <div>Nov 3, 2025 | By Simran Ahuja</div>
+          <div>A balanced diet is crucial. Find out what to eat for strength, energy, and recovery.</div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Info -->
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>Email: <a href="mailto:info@peakfitnessclub.com">info@peakfitnessclub.com</a></p>
+      <p>Phone: +91-88999-76543</p>
+      <p>Address: 456 Gym Street, Muradnagar, India</p>
+    </section>
+  </div>
+  <footer>
+    &copy; 2025 Peak Fitness Club. All rights reserved.
+  </footer>
+</body>
+</html>
